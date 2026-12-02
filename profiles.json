@@ -1,10 +1,11 @@
 {
   "version": 1,
-  "revision": 8,
+  "revision": 9,
   "guest": {
     "apps": [
       "agent-loops",
-      "portfolio"
+      "portfolio",
+      "home-server"
     ]
   },
   "profiles": [
