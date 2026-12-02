@@ -3,6 +3,6 @@
   "guest": { "apps": ["portfolio"] },
   "profiles": [
     { "id": "tammy", "name": "Tammy", "aliases": [], "inheritsGuest": true, "apps": ["units", "cardlens", "home-server"] },
-    { "id": "recruiter", "name": "Recruiter", "aliases": [], "inheritsGuest": true, "apps": ["home-server", "cardlens"] }
+    { "id": "recruiter", "name": "Recruiter", "aliases": [], "inheritsGuest": true, "apps": ["portfolio", "home-server"] }
   ]
 }
