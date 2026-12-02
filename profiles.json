@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 7,
+  "revision": 8,
   "guest": {
     "apps": [
       "agent-loops",
@@ -24,6 +24,19 @@
       "id": "recruiter",
       "name": "Recruiter",
       "aliases": [],
+      "inheritsGuest": true,
+      "apps": [
+        "agent-loops",
+        "portfolio",
+        "home-server"
+      ]
+    },
+    {
+      "id": "melodie",
+      "name": "Melodie",
+      "aliases": [
+        "Anne"
+      ],
       "inheritsGuest": true,
       "apps": [
         "agent-loops",
