@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 4,
+  "revision": 5,
   "guest": {
     "apps": [
       "portfolio"
@@ -26,7 +26,9 @@
       "inheritsGuest": true,
       "apps": [
         "portfolio",
-        "home-server"
+        "home-server",
+        "agent-loops",
+        "changelog"
       ]
     }
   ]
